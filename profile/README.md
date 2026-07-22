@@ -1,6 +1,12 @@
-# GitHub Organization Profile Draft
+# GitHub Organization Profile
 
-Use this as the `README.md` content for the `dawnportinfo-design/.github` profile repository after the six public repositories are created.
+The `dawnportinfo-design` organization profile is published and should be used as the reviewer-friendly landing page for the application organization URL.
+
+- Organization URL: https://github.com/dawnportinfo-design/
+- Profile repository: https://github.com/dawnportinfo-design/.github
+- Published profile README: https://github.com/dawnportinfo-design/.github/blob/main/profile/README.md
+
+The public `profile/README.md` content should stay aligned with the profile text below whenever repository descriptions or review order changes.
 
 ## Dawnport Crisis Access Toolkit
 
@@ -43,4 +49,3 @@ The repositories use synthetic examples and reviewer-ready checks. They should n
 ## Suggested Topics
 
 `digital-security`, `human-rights`, `internet-freedom`, `civil-society`, `open-source`, `synthetic-data`, `local-first`
-
