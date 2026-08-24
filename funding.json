@@ -1,0 +1,158 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.1.0",
+  "entity": {
+    "type": "group",
+    "role": "maintainer",
+    "name": "Dawnport",
+    "email": "dawnport.info@gmail.com",
+    "description": "Dawnport develops open-source digital security tools for journalists, independent media organizations, human rights defenders, civil society organizations, and others operating under digital pressure or in high-risk environments. The Dawnport Crisis Access Toolkit consists of six focused open-source projects covering phone-number dependency, trusted mirror metadata, mirror readiness, visible information leaks, localized phishing research, and first-hour DDoS response.",
+    "webpageUrl": {
+      "url": "https://github.com/dawnportinfo-design/"
+    }
+  },
+  "projects": [
+    {
+      "guid": "number-exit-kit",
+      "name": "Number Exit Kit",
+      "description": "A local-first tool for identifying and reducing risky dependency on phone numbers across account recovery, two-factor authentication, messaging identity, public contact, and related identity-safety workflows.",
+      "webpageUrl": {
+        "url": "https://github.com/dawnportinfo-design/number-exit-kit"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dawnportinfo-design/number-exit-kit"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": [
+        "security",
+        "privacy",
+        "digital-security",
+        "local-first",
+        "human-rights",
+        "identity"
+      ]
+    },
+    {
+      "guid": "signed-mirror-manifest",
+      "name": "Signed Mirror Manifest",
+      "description": "A specification and CLI for publishing, signing, verifying, rotating, and revoking trusted mirror URL metadata, including authenticity, expiry, sequence, and revocation information.",
+      "webpageUrl": {
+        "url": "https://github.com/dawnportinfo-design/signed-mirror-manifest"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dawnportinfo-design/signed-mirror-manifest"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": [
+        "security",
+        "cryptography",
+        "internet-freedom",
+        "digital-security",
+        "networking",
+        "open-source"
+      ]
+    },
+    {
+      "guid": "mirror-readiness-checker",
+      "name": "Mirror Readiness Checker",
+      "description": "A Go CLI that evaluates whether a mirror is operationally ready, current, trusted, and safe to announce, including signed-manifest compatibility, expiry, revocation, and publication-safety checks.",
+      "webpageUrl": {
+        "url": "https://github.com/dawnportinfo-design/mirror-readiness-checker"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dawnportinfo-design/mirror-readiness-checker"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": [
+        "security",
+        "networking",
+        "internet-freedom",
+        "digital-security",
+        "cli",
+        "open-source"
+      ]
+    },
+    {
+      "guid": "visual-leak-checker",
+      "name": "Visual Leak Checker",
+      "description": "A tool for reviewing screenshots, PDFs, and support artifacts for visible identity and information leaks before sharing, including account handles, phone fragments, device names, locations, QR codes, and notification previews.",
+      "webpageUrl": {
+        "url": "https://github.com/dawnportinfo-design/visual-leak-checker"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dawnportinfo-design/visual-leak-checker"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": [
+        "security",
+        "privacy",
+        "digital-security",
+        "redaction",
+        "human-rights",
+        "open-source"
+      ]
+    },
+    {
+      "guid": "phishing-locale-corpus",
+      "name": "Phishing Locale Corpus",
+      "description": "A synthetic-first corpus specification and validation toolkit for studying localized phishing patterns without publishing real victim messages, live phishing URLs, or sensitive campaign information.",
+      "webpageUrl": {
+        "url": "https://github.com/dawnportinfo-design/phishing-locale-corpus"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dawnportinfo-design/phishing-locale-corpus"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": [
+        "security",
+        "phishing",
+        "synthetic-data",
+        "localization",
+        "research",
+        "digital-security"
+      ]
+    },
+    {
+      "guid": "ddos-first-hour",
+      "name": "DDoS First Hour",
+      "description": "A conservative first-hour response planner for DDoS incidents and access disruption, focused on evidence preservation, DNS caution, mirror decision gates, communications, role clarity, and disciplined public updates.",
+      "webpageUrl": {
+        "url": "https://github.com/dawnportinfo-design/ddos-first-hour"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dawnportinfo-design/ddos-first-hour"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": [
+        "security",
+        "ddos",
+        "incident-response",
+        "digital-security",
+        "networking",
+        "open-source"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "paypal",
+        "type": "payment-provider",
+        "address": "dawnport.info@gmail.com",
+        "description": "Support the continued development of the Dawnport Crisis Access Toolkit through PayPal."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "general-support",
+        "status": "active",
+        "name": "Dawnport open-source development",
+        "description": "Support ongoing development, testing, maintenance, documentation, accessibility improvements, localization, security hardening, and stable releases across the six Dawnport Crisis Access Toolkit projects.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": ["paypal"]
+      }
+    ]
+  }
+}
