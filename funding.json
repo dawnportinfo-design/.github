@@ -22,7 +22,9 @@
       "repositoryUrl": {
         "url": "https://github.com/dawnportinfo-design/number-exit-kit"
       },
-      "licenses": ["spdx:MIT"],
+      "licenses": [
+        "spdx:MIT"
+      ],
       "tags": [
         "security",
         "privacy",
@@ -42,7 +44,9 @@
       "repositoryUrl": {
         "url": "https://github.com/dawnportinfo-design/signed-mirror-manifest"
       },
-      "licenses": ["spdx:MIT"],
+      "licenses": [
+        "spdx:MIT"
+      ],
       "tags": [
         "security",
         "cryptography",
@@ -62,7 +66,9 @@
       "repositoryUrl": {
         "url": "https://github.com/dawnportinfo-design/mirror-readiness-checker"
       },
-      "licenses": ["spdx:MIT"],
+      "licenses": [
+        "spdx:MIT"
+      ],
       "tags": [
         "security",
         "networking",
@@ -82,7 +88,9 @@
       "repositoryUrl": {
         "url": "https://github.com/dawnportinfo-design/visual-leak-checker"
       },
-      "licenses": ["spdx:MIT"],
+      "licenses": [
+        "spdx:MIT"
+      ],
       "tags": [
         "security",
         "privacy",
@@ -102,7 +110,9 @@
       "repositoryUrl": {
         "url": "https://github.com/dawnportinfo-design/phishing-locale-corpus"
       },
-      "licenses": ["spdx:MIT"],
+      "licenses": [
+        "spdx:MIT"
+      ],
       "tags": [
         "security",
         "phishing",
@@ -122,7 +132,9 @@
       "repositoryUrl": {
         "url": "https://github.com/dawnportinfo-design/ddos-first-hour"
       },
-      "licenses": ["spdx:MIT"],
+      "licenses": [
+        "spdx:MIT"
+      ],
       "tags": [
         "security",
         "ddos",
@@ -140,18 +152,53 @@
         "type": "payment-provider",
         "address": "dawnport.info@gmail.com",
         "description": "Support the continued development of the Dawnport Crisis Access Toolkit through PayPal."
+      },
+      {
+        "guid": "buy-me-a-coffee",
+        "type": "payment-provider",
+        "address": "https://buymeacoffee.com/dawnport",
+        "description": "Support the Dawnport Crisis Access Toolkit through Buy Me a Coffee."
       }
     ],
     "plans": [
       {
-        "guid": "general-support",
+        "guid": "maintenance-security",
         "status": "active",
-        "name": "Dawnport open-source development",
-        "description": "Support ongoing development, testing, maintenance, documentation, accessibility improvements, localization, security hardening, and stable releases across the six Dawnport Crisis Access Toolkit projects.",
-        "amount": 0,
+        "name": "Maintenance and security updates",
+        "description": "USD 400 per month for dependency updates, vulnerability response, bug fixes, stable releases, and documentation maintenance across the Dawnport Crisis Access Toolkit.",
+        "amount": 400,
         "currency": "USD",
-        "frequency": "one-time",
-        "channels": ["paypal"]
+        "frequency": "monthly",
+        "channels": [
+          "paypal",
+          "buy-me-a-coffee"
+        ]
+      },
+      {
+        "guid": "mirror-testing-infrastructure",
+        "status": "active",
+        "name": "Mirror and testing infrastructure",
+        "description": "USD 600 per year for trusted-mirror verification, domains, hosting, testing environments, and monitoring.",
+        "amount": 600,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "paypal",
+          "buy-me-a-coffee"
+        ]
+      },
+      {
+        "guid": "localization-user-support",
+        "status": "active",
+        "name": "Localization and user support",
+        "description": "USD 1,200 per year for localization, accessibility improvements, user guides, and community support for journalists, independent media, human rights defenders, and civil society.",
+        "amount": 1200,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "paypal",
+          "buy-me-a-coffee"
+        ]
       }
     ]
   }
